@@ -6,6 +6,8 @@ See [PROJECT_SUMMARY.md](./PROJECT_SUMMARY.md) for the hackathon pitch, audience
 
 **Live demo:** [local-loop-dublin.adrian-account-638.workers.dev](https://local-loop-dublin.adrian-account-638.workers.dev)
 
+![Local Loop demo showing nearby Dublin products and shops](https://github.com/user-attachments/assets/c1c24439-da89-4a73-88d3-d8d4809bb55c)
+
 ## Run locally
 
 ```sh
