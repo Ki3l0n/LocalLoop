@@ -4,6 +4,8 @@
 
 **Local Loop helps Dublin shoppers discover what nearby independent shops have today, compare new products with circular alternatives, and turn online browsing into in-store visits and purchases.**
 
+**Built as part of:** [Codex Community Night — Dublin Builder Night 2026](https://codex-dublin-builder-night-2026.sorrrraaaaaaaa.chatgpt.site/)
+
 **Live demo:** [local-loop-dublin.adrian-account-638.workers.dev](https://local-loop-dublin.adrian-account-638.workers.dev)
 
 ## What we built
